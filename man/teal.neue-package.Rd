@@ -30,6 +30,11 @@ Main entry points:
 \author{
 \strong{Maintainer}: Tulio Author \email{tulio@example.com}
 
+Authors:
+\itemize{
+  \item Tulio Author \email{tulio@example.com}
+}
+
 Other contributors:
 \itemize{
   \item The Inter Project Authors (Inter font (SIL Open Font License 1.1)) [copyright holder]
